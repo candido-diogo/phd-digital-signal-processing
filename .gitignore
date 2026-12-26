@@ -1,0 +1,14 @@
+# Generated files and notebook checkpoints
+*.class
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Local audio/video and demo output (not redistributed)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.bgr
+captura/
