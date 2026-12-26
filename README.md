@@ -6,6 +6,12 @@ This repository presents coursework in **Digital Signal Processing** (*Processam
 
 The final project implements a five-band finite impulse response (FIR) audio equalizer in Java, with an interactive graphical interface, real-time adjustment of band gains, and spectral analysis of the processed output.
 
+## Course archive | Acervo da disciplina
+
+- [Plano de ensino original](course/plano-de-ensino.pdf) e [roteiro de estudos](course/roteiro-de-estudos.md)
+- [Listas de exercícios — tópicos para revisão](exercises/README.md)
+- [Bibliografia e materiais de apoio](references/README.md)
+
 ## Final project — Five-band FIR equalizer
 
 | Band center | Nominal passband |
